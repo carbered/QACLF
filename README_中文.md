@@ -9,7 +9,11 @@ QACLF（Quantile-Aligned Conservative Late Fusion，分位数对齐保守晚期�
 
 仓库地址：[carbered/QACLF](https://github.com/carbered/QACLF)。当前中文 Word 初稿不上传。
 
-## 当前结果
+## 跨预测器归一化分析
+
+[2026 年 11 月新增分析](result/qaclf-cross-predictor-20261126/README.md)在同一组五个 TCGA 队列上比较五种冻结病理预测器、四种分数融合方案。相对于经 ECDF 映射的病理单分支，ECDF 融合使五种预测器的宏平均 C-index 提高 0.0097–0.0185，五个描述性配对区间均高于零。目录提供逐折指标、汇总结果、配对区间与 CPU 复跑脚本，不新增患者级数据。下方是早期八模型归档基准，与这次组学重拟合结果分开报告。
+
+## 八模型归档基准
 
 五个 TCGA 队列共享固定患者级外层五折划分，八种模型使用 CONCH 病理输入。
 

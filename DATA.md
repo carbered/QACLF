@@ -1,6 +1,16 @@
 # Data setup
 
-## Current QACLF release
+## Cross-predictor normalization analysis
+
+[The November 2026 archive](result/qaclf-cross-predictor-20261126/README.md)
+includes aggregate results and a CPU replay script for the five-predictor
+normalization comparison. Verifying the published tables needs only the
+repository. Recomputing the bootstrap intervals additionally requires the
+original train/test curve exports for the five frozen predictors and the
+omics tables below. The archive documents the required layout and SHA-256
+checksums; this update does not distribute additional patient-level data.
+
+## Archived eight-model benchmark
 
 The method and distributed paths use the QACLF name.
 Current summaries and 225 compact probability-curve inputs are under
@@ -13,7 +23,7 @@ Canonical outcomes and train/test membership come from `data_split/5foldcv/`.
 `protocol/qaclf_nested_v1/` includes the exact cloud code, contracts and frozen
 inner plans. The `results/` subdirectory includes 50 completed-run summaries and
 epoch-selection records, not weights, scaler feature states or training logs.
-Current metric verification needs no additional patient data. Re-training and
+Verification of these archived metrics needs no additional patient data. Re-training and
 refitting still require the omitted upstream inputs below. Historical full-window
 and old-comparator directories are retained for audit, not current tables.
 

@@ -13,7 +13,11 @@ Score alignment is not itself survival-probability calibration.
 Repository: [carbered/QACLF](https://github.com/carbered/QACLF).
 The current Chinese Word manuscript is private and is not included.
 
-## Current Results
+## Cross-predictor normalization analysis
+
+The [November 2026 analysis](result/qaclf-cross-predictor-20261126/README.md) compares four score-fusion variants across five frozen CONCH-based pathology predictors on the same five TCGA cohorts. With ECDF fusion, macro-average C-index gains over ECDF-mapped pathology alone ranged from 0.0097 to 0.0185 across predictors, with all five descriptive paired intervals above zero. The archive includes fold-level C-indices, cohort and macro summaries, paired intervals, and a CPU replay script. No new patient-level data are included in this update.
+
+## Archived eight-model benchmark
 
 Five TCGA cohorts (BLCA, BRCA, GBMLGG, LUAD and UCEC) share fixed patient-level
 outer five-fold splits. All eight models use precomputed CONCH pathology inputs.
